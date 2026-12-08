@@ -1,0 +1,12 @@
+runs/*
+!runs/.keep
+models/*
+!models/.keep
+dataset/
+calib/images/*
+!calib/images/.keep
+*_from_supervisor.yaml
+*.mp4
+*.pt
+__pycache__/
+*.pyc

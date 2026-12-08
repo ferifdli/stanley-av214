@@ -1,0 +1,8 @@
+# Raspberry Pi OS Bookworm (64-bit). picamera2 dari apt, bukan pip.
+numpy
+opencv-python        # atau: sudo apt install python3-opencv
+pyyaml
+pyserial
+matplotlib
+pupil-apriltags      # opsional; jika gagal install, otomatis pakai cv2.aruco
+ultralytics          # untuk YOLO (langkah 2-3)
